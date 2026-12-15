@@ -5,7 +5,7 @@
 <tbody>
 <tr v-click><td><b>Anggota</b></td><td>Menyiapkan rencana di Excel sendiri, mencatat kegiatan di kipApp lalu mengetik lagi di Excel, mengetik target dan realisasi sebagai kalimat, menyerahkan lembar ke PJ</td><td>Mengisi rencana Senin pukul 09.00 di Rekap Mingguan, mencatat sekali di kipApp atau Kinetik, mengisi target dan capaian berupa angka, uraian dan link bukti. Tidak menyerahkan apa pun</td></tr>
 <tr v-click><td><b>PJ</b></td><td>Menagih rencana satu per satu, menerima lembar anggota, copy ke lembar rekap tim dan menghitung manual, menulis paragraf rekap di Excel</td><td>Membuka Kepatuhan Rencana dan Rekap Mingguan tim, memeriksa angka per RK, menulis satu parafrase per RK, mengisi target dan capaian RK, lalu mengunci</td></tr>
-<tr v-click><td><b>Pimpinan</b></td><td>Menunggu staf menyusun bahan, membaca Excel tiap tim, meminta PJ memeriksa lewat pesan, menunggu bahan FRA</td><td>Membuka "Perlu perhatian" dan rekap per minggu, bulan atau triwulan, menulis Catatan Pimpinan (PJ dapat notifikasi), membuka Triwulanan (FRA) yang tersusun dari rekap bulanan</td></tr>
+<tr v-click><td><b>Pimpinan</b></td><td>Menunggu staf menyusun bahan, membaca Excel tiap tim, meminta PJ memeriksa lewat pesan, menunggu bahan FRA</td><td>Membuka "Perlu perhatian" dan rekap per minggu, bulan atau triwulan, menulis Catatan Pimpinan (PJ dapat notifikasi), membuka rekap Triwulanan yang tersusun dari rekap bulanan</td></tr>
 </tbody>
 </table>
 
