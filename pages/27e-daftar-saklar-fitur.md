@@ -15,7 +15,7 @@
 
 <!--
 Ini daftar saklar yang ada di menu Fitur, lengkap dengan keadaannya hari ini.
-[click] Kirim kegiatan ke atasan. Menyala, dan sudah kami uji langsung di kipApp pada SKP sendiri.
+[click] Kirim kegiatan ke atasan. Menyala, dan sudah kami uji langsung di kipApp pada SKP sendiri. Bila dimatikan, kotak Kegiatan ke atasan di Beranda pimpinan ikut disembunyikan.
 [click] Ubah dan hapus kegiatan setelah dikirim ke kipApp. Menyala, sudah diuji langsung.
 [click] Nilai SKP oleh atasan. Menyala, tetapi belum pernah dijalankan ke kipApp asli, jadi nilai pertama diisi bersama atasan dan diperiksa di kipApp.
 [click] Pembuatan RK Ketua, proyek, dan RK Anggota di kipApp dengan akun PJ. Menyala, belum diuji langsung, jadi proyek pertama dibuat bersama PJ.
