@@ -9,5 +9,5 @@ Ini Kertas Kerja FRA, tempat nilai SAKIP. Dulu spreadsheet, sekarang form dengan
 [click] Pertama, pilih triwulannya.
 [click] Kedua, nilai SAKIP tahun ini.
 [click] Ketiga, predikat SAKIP dihitung otomatis dari angka yang diisi.
-[click] Keempat, tabel indikator: target, alokasi, realisasi, dan capaian per triwulan. Tim pemilik tiap indikator juga dicatat.
+[click] Keempat, tabel indikator: target, alokasi, realisasi, dan capaian per triwulan. Tim pemilik tiap indikator juga dicatat. Di tab Lembar TW, kendala dan tindak lanjut tiap indikator ikut tampil, dan PJ tim pemiliknya bisa menyunting langsung dari lembar itu.
 -->
