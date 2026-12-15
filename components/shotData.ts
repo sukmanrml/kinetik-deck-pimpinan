@@ -282,7 +282,7 @@ export const shots: Record<string, ShotDef> = {
                 "n": 3,
                 "x": 86.5,
                 "y": 66.9,
-                "text": "Status tiap kegiatan, misalnya Selesai, belum dikirim."
+                "text": "Status tiap kegiatan, misalnya Selesai."
             },
             {
                 "n": 4,
