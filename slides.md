@@ -152,7 +152,7 @@ src: ./pages/26e-masukan-fra.md
 ---
 
 ---
-src: ./pages/26f-kendala-bulanan.md
+src: ./pages/26f-kendala-di-rekap-bulanan.md
 ---
 
 ---
